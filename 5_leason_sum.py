@@ -59,4 +59,3 @@ else:
     else:
         print(f"server returned unexpected error with status code: {post_response.status_code}")
 
-
